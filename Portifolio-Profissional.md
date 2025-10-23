@@ -1,8 +1,8 @@
 # Bem vindo ao projeto Portifólio Profissional
 
 ## Controle de Versões
-|Versão|Data|Autor|Nota da Revisão|
-1.0|23/10|João|Foi Iniciado o Projeto|
+|Versão|Data |Autor|Nota da Revisão       |
+|1.0   |23/10|João |Foi Iniciado o Projeto|
 
 ## Objetivo: 
  * O objetivo desse portifólio profissional é para organizar e documentar nossos projetos, trabalhos, feito para fins didáticos da escola SENAI.

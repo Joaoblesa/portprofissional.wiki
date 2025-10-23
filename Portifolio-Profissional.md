@@ -25,6 +25,7 @@
 
 ## Premissas e restrições:
  * O projeto não poderá ser atrasado, caso ocorra atrasos deverá ser descontado da equipe onde correu o atraso
+ * prazo de 1 semana
 
 ## Entregaveis: 
  * Header (Nome, Welcome, Job, Descrição Rápida)
@@ -34,6 +35,13 @@
  * Footer - Contato (e-mail e celular)
 
 ## Marcos:
+* Documentação
+* Levantamento de Requisitos
+* Modelagem do banco
+* Back-end
+* Teste da funcionalidade das funções
+* Front-end
+* Teste da usabilidade do projeto
 
 ## Riscos:
 

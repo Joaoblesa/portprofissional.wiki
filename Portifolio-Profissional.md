@@ -12,7 +12,10 @@
  * Esse portifólio foi feito para fins didáticos da escola SENAI.
 
 ## Descrição do Projeto e principais requisitos: 
- * Estrutura e organização, lista de projetos, documentação de cada projeto e evidencias
+ * Estrutura e organização
+ * lista de projetos 
+ * documentação de cada projeto 
+ * evidencias
 
 ## Equipe do projeto: 
  * João Vitor
@@ -21,11 +24,11 @@
  * João Vitor
 
 ## Patrocinador: 
- * Professora da Escola Senai
+ * Yuri komuta
 
 ## Premissas e restrições:
  * O projeto não poderá ser atrasado, caso ocorra atrasos deverá ser descontado da equipe onde correu o atraso
- * prazo de 1 semana
+ * prazo de 2 semana
 
 ## Entregaveis: 
  * Header (Nome, Welcome, Job, Descrição Rápida)
@@ -42,6 +45,29 @@
 * Teste da funcionalidade das funções
 * Front-end
 * Teste da usabilidade do projeto
+
+|Marcos|Previsão|
+| :--- | :---  |
+| Documentação  | inicio ao fim do Projeto |
+| |  |
+|Levantamento de Requisitos|Inicio do Projeto|
+| | |
+|Modelagem do banco|Inicio do Projeto|
+| | |
+|Back-end|Meio do Projeto|
+| |  |
+|Teste da funcionalidade das funções|Meio do Projeto|
+|  | |
+|Front-end|Fim do Projeto|
+| |   |
+|Teste da usabilidade do projeto|Fim do Projeto|
+
+
+
+
+
+
+
 
 ## Riscos:
 

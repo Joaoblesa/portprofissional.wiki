@@ -46,31 +46,29 @@
 * Front-end
 * Teste da usabilidade do projeto
 
-|Marcos|Previsão|data|
+|Marcos|Previsão|inicio - fim|
 | :--- | :---  | :--- |
 | Documentação  | inicio ao fim do Projeto | 01/12/25 - 16/12/25  |
 | | | |
-|Levantamento de Requisitos|Inicio do Projeto| 01/12/25 - 03/12/25 |
+|Levantamento de Requisitos|Inicio do Projeto| 01/12/25 - 05/12/25 |
 | | | |
-|Modelagem do banco|Inicio do Projeto| 04/12/25 - 06/12/25 |
+|Front-end|Fim do Projeto| 06/12/25 - 13/12/25 | 
 | | | |
-|Back-end|Meio do Projeto| 07/12/25 - 10/12/25|
-| | | |
-|Teste da funcionalidade das funções|Meio do Projeto| 10/12/25 - 11/12/25 |
-| | | |
-|Front-end|Fim do Projeto| 11/12/25 - 15/12/25 | 
-| | | |
-|Teste da usabilidade do projeto|Fim do Projeto| 15/12/25 - 16/12/25|
-
-
-
-
-
-
-
+|Teste da usabilidade do projeto|Fim do Projeto| 13/12/25 - 16/12/25|
 
 ## Riscos:
 
+|Riscos||
+| :--- | :---  | 
+| Alto | Levantamento de requisitos incorreto |
+| | | 
+|Altissimo|Falta de fundos|
+|  |  |
+|Baixo |Risco de usabilidade|
+| |  |
+|Alto |Risco de mal planejamento|
+|  |  |
+|Médio|Atraso com o cronograma|
 
 
 

@@ -70,6 +70,18 @@
 |  |  |
 |Médio|Atraso com o cronograma|
 
+## Fluxo de Caixa do Projeto
+1. Full Stack
+
+### 2 semanas de trabalho
+
+_**Full Stack - 0h trabalhara 80 horas no projeto**_
+* Valor Total   = R$7.200
+* Tecnologias   = R$1.500
+* Contingências = R$1.500
+* Marketing     = R$1.000
+
+_**Valor Total do Projeto = R$ 11.200**_
 
 
 

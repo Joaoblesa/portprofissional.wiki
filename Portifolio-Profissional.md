@@ -72,16 +72,20 @@
 
 ## Fluxo de Caixa do Projeto
 1. Full Stack
+2. DBA
 
 ### 2 semanas de trabalho
 
-_**Full Stack - 0h trabalhara 80 horas no projeto**_
-* Valor Total   = R$7.200
-* Tecnologias   = R$1.500
-* Contingências = R$1.500
-* Marketing     = R$1.000
+_**Full Stack - 90$h trabalhara 80 horas no projeto**_
+_**DBA        - 50$h trabalhara 10 horas no projeto**_
 
-_**Valor Total do Projeto = R$ 11.200**_
+* Valor Total Full Stack = R$7.200
+* Valor Total DBA        = R$500
+* Tecnologias            = R$1.500
+* Contingências          = R$1.500
+* Marketing              = R$1.000
+
+_**Valor Total do Projeto = R$ 11.700**_
 
 
 

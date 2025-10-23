@@ -1,4 +1,4 @@
-#Bem vindo ao projeto Portifólio Profissional# 
+# Bem vindo ao projeto Portifólio Profissional
 
 Objetivo: 
  * O objetivo desse portifólio profissional é para organizar e documentar nossos projetos, trabalhos, feito para fins didáticos da escola SENAI.

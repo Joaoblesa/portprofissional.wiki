@@ -76,8 +76,8 @@
 
 ### 2 semanas de trabalho
 
-_**Full Stack - 90$h trabalhara 80 horas no projeto**_
-_**DBA        - 50$h trabalhara 10 horas no projeto**_
+## _**Full Stack - 90$h trabalhara 80 horas no projeto**_
+## _**DBA        - 50$h trabalhara 10 horas no projeto**_
 
 * Valor Total Full Stack = R$7.200
 * Valor Total DBA        = R$500
